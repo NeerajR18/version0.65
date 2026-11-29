@@ -3,13 +3,13 @@
 version0.65 is an almost 65% keyboard. It is a bluetooth keyboard, using the SuperMini nRF52840 board, which is pin compatible with the nice!nano v2.
 It has a built in battery along with a On/Off switch.
 
-The keyboard is hotswap, with gateron hotswap sockets and Gateron Blue switches.
+The keyboard is hotswap, with gateron hotswap sockets and a mix of Linear and Clicky switches.
 
 The PCB was designed in KiCad and the case was designed in Autodesk Fusion. The footprints for the switches have been taken from the marbastlib library - https://github.com/ebastler/marbastlib
 
 This Keyboard was made for Hack Club KEEB.
 
-Note: This is still a WIP. Please copy at your own risk.
+Note: This PCB has some minor issues. Refer to the last section in the README. Copy at your own risk.
 
 ## Repository Guide
 ```
@@ -135,3 +135,12 @@ Firmware repository- https://github.com/NeerajR18/zmk-config-version0.65
 | M3 × 16mm Screws | 20 | 0.023 | 0.46 | https://onlyscrews.in/products/hex-allen-csk-m3-x-16-screw-pack-of-20 |
 | Shipping charges |-| - | 7 | - |
 | **Total** |  |  | **107.07** |  |
+
+
+## Known Issues
+
+- While making the PCB, the schematic was wired in such a way that the switches in the far right (Planned to be mapped to Down Arrow and Right Arrow) have the same matrix value (ROW13, COL4) which causes them both to work as the same switch. This is a PCB error which cannot be reversed in this iteration. This cannot be fixed in firmware either unless the arrow keys are mapped to a different matrix position.
+
+- The Bluetooth mode works to a certain extent, but with an external battery, it has not been tested.
+
+- Case has not been tested. The keyboard is on a bare PCB. Since the keyboard is hotswap, it can easily be assembled later.
