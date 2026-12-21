@@ -7,9 +7,11 @@ The keyboard is hotswap, with gateron hotswap sockets and a mix of Linear and Cl
 
 The PCB was designed in KiCad and the case was designed in Autodesk Fusion. The footprints for the switches have been taken from the marbastlib library - https://github.com/ebastler/marbastlib
 
-This Keyboard was made for Hack Club KEEB.
+This Keyboard was made for Hack Club KEEB transferred to Hack Club Fabricate.
 
 Note: This PCB has some minor issues. Refer to the last section in the README. Copy at your own risk.
+
+<img width="8192" height="6144" alt="IMG20261221211103 jpg" src="https://github.com/user-attachments/assets/b6b08ca1-9193-492b-9a0a-ada8e2c1b991" />
 
 ## Repository Guide
 ```
