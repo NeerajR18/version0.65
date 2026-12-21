@@ -13,6 +13,8 @@ Note: This PCB has some minor issues. Refer to the last section in the README. C
 
 <img width="8192" height="6144" alt="IMG20261221211103 jpg" src="https://github.com/user-attachments/assets/b6b08ca1-9193-492b-9a0a-ada8e2c1b991" />
 
+https://youtu.be/G859ZkEXm0g - Demo
+
 ## Repository Guide
 ```
 version1/
