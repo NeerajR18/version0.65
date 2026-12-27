@@ -25,15 +25,8 @@ version1/
 |   └── fp-lib-table
 |
 |── CAD/
-|   |── Base/
-|   |   |── version0.65-base-left.step
-|   |   |── version0.65-base-middle.step
-|   |   └── version0.65-base-right.step
-|   |   
-|   |──── Top/
-|   |     |── version0.65-plate-left.step
-|   |     └── version0.65-plate-right.step
-|   |
+|   |── Base.step
+|   |── Plate.step
 |   |── version0.65-assembly.step
 |   └── version0.65.f3z
 | 
@@ -41,24 +34,12 @@ version1/
 |    |── gerbers.zip/
 |    |
 |    |── STL Files/
-|    |   |─── version0.65-base/
-|    |   |    |── version0.65-base-left.stl
-|    |   |    |── version0.65-base-middle.stl
-|    |   |    └── version0.65-base-right.stl
-|    |   |
-|    |   └─── version0.65-plate/
-|    |        |── version0.65-plate-left.stl
-|    |        └── version0.65-plate-right.stl
+|    |   |─── Base.stl
+|    |   └─── Plate.stl
 |    |
 |    └── STEP Files/
-|           |─── version0.65-base/
-|           |      |── version0.65-base-left.step
-|           |      |── version0.65-base-middle.step
-|           |      └── version0.65-base-right.step
-|           |
-|           └──── version0.65-plate/
-|                   |── version0.65-plate-left.step
-|                   └── version0.65-plate-right.step
+|           |─── Base.step
+|           └─── Plate.step
 |
 |── Assets/
 |    |── Keycaps/
