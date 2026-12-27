@@ -95,29 +95,32 @@ The case has been split to accomodate 3D printing. The plates and base have smal
 
 #### Full Assembly
 ##### Top View
-<img width="969" height="392" alt="image" src="https://github.com/user-attachments/assets/b764fcc6-3e90-40c2-b1d1-901356535a4f" />
+<img width="1802" height="632" alt="image" src="https://github.com/user-attachments/assets/92214875-ba38-41cf-b446-b80b7d66e409" />
 
 #####  Side View
-<img width="778" height="349" alt="image" src="https://github.com/user-attachments/assets/310366f0-f7fd-4fbb-a767-60109e995a82" />
-
+<img width="1067" height="587" alt="image" src="https://github.com/user-attachments/assets/82d46c1a-ea03-4869-85d6-421b16849d3e" />
 
 
 #### Top Plate
 ##### Top View
-<img width="977" height="348" alt="image" src="https://github.com/user-attachments/assets/471eedb7-97e5-437f-9a17-4e4bdbee15ed" />
+<img width="1117" height="427" alt="image" src="https://github.com/user-attachments/assets/c715ee56-ba5f-47ae-be06-48de3e1cc8f9" />
+
 
 #####  Side View
-<img width="908" height="387" alt="image" src="https://github.com/user-attachments/assets/d9fc37f1-44ec-41a5-bd9b-b73f3cf80268" />
+<img width="1376" height="808" alt="image" src="https://github.com/user-attachments/assets/6672e42e-1357-49d8-a15d-c7a2440e12be" />
+
 
 #### Base
 ##### Top View
-<img width="962" height="338" alt="image" src="https://github.com/user-attachments/assets/2a15a90f-0293-4bd8-a7ad-860e2e9839a1" />
+<img width="1340" height="502" alt="image" src="https://github.com/user-attachments/assets/4c8ece9a-752b-49e2-a0f1-0174c472d15c" />
+
 
 #####  Side View
-<img width="1046" height="425" alt="image" src="https://github.com/user-attachments/assets/d2c979e7-7051-4633-84a1-f92e3291421a" />
+<img width="1297" height="747" alt="image" src="https://github.com/user-attachments/assets/2401a10d-4c0a-4cc0-8f6d-0faadc1b5ef3" />
+
  
 ## Firmware
-version0.65 uses ZMK firmare. While the firmware has not been tested IRL, it can be found in a separate repository.
+version0.65 uses ZMK firmware. The firmware has been tested and is working. To flash, short the RST and GND pins together, hold, release then hold again, until a drive named NICENANO appears. Drag the .uf2 file into the drive and the device is flashed.
 
 Firmware repository- https://github.com/NeerajR18/zmk-config-version0.65
 
