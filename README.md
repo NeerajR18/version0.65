@@ -130,6 +130,6 @@ Firmware repository- https://github.com/NeerajR18/zmk-config-version0.65
 
 - While making the PCB, the schematic was wired in such a way that the switches in the far right (Planned to be mapped to Down Arrow and Right Arrow) have the same matrix value (ROW13, COL4) which causes them both to work as the same switch. This is a PCB error which cannot be reversed in this iteration. This cannot be fixed in firmware either unless the arrow keys are mapped to a different matrix position.
 
-- The Bluetooth mode works to a certain extent, but with an external battery, it has not been tested.
+- The Bluetooth mode works on one device at time, on multiple connections it experiences lag.
 
-- Case has not been tested. The keyboard is on a bare PCB. Since the keyboard is hotswap, it can easily be assembled later.
+
